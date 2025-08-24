@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0%;
+            padding: 0%;
+            background-image: url(img/ChatGPT\ Image\ Aug\ 24\,\ 2025\,\ 09_07_37\ PM.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+         .content{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* justify-content: center; */
+            margin: 0% -5.5%;
+            /* border: 1px solid wheat; */
+            height: 70vh;
+            width: 27%;
+            padding: 5% 10%;
+            position: absolute;
+            top: 0%;
+            left: 33%;
+
+         }
+         .content > h1{
+            color: aliceblue;
+            background-color: rgb(43, 3, 3);
+            border-radius: 30px;
+            font-size: 300%;
+            padding: 5%;
+            border: 3px solid rgb(224, 162, 69) ;
+         }
+         #dice{
+            /* border: 6px solid rgb(223, 144, 40); */
+            border: 6px solid rgb(224, 162, 69) ;
+            height: 45vh;
+            width: 70%;
+            /* padding: 8%; */
+            background-color:rgb(43, 3, 3) ;
+            border-radius: 20px;
+         }
+         #dice > img {
+            height:77%;
+            width: 85%;
+            background-color: aliceblue;
+            margin: 12% 8% ;
+            border-radius: 43px;
+
+         }
+         #btn{
+            background-color: rgb(139, 7, 7);
+            border: 1px solid salmon;
+            color: aliceblue;
+            padding: 5% 7%;
+            border-radius: 30px;
+            margin-top: 5%;
+         }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>🎲 Dice Roller</h1>
+        <div id="dice">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Dice-1-b.svg" alt="">
+    </div>
+
+    <button id="btn" onclick="gener()">ROLL DICE 🎲</button>
+    </div>
+
+
+    <script>
+        function gener() {
+            let genNum = Math.random() * 6
+            console.log(Math.random());
+
+
+            console.log(genNum);
+            let  ceilNum = Math.ceil(genNum)
+            console.log(ceilNum);
+
+            if (ceilNum == 1){
+                // alert('Its "1"')
+               let dice = document.getElementById('dice')
+               dice.innerHTML = `
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Dice-1-b.svg" alt="">
+               `
+            }
+            else if (ceilNum == 2){
+                // alert('Its "2"')
+                let dice = document.getElementById('dice')
+               dice.innerHTML = `
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Dice-2-b.svg" alt="">
+               `
+            }
+            else if (ceilNum == 3){
+                // alert('Its "3"')
+                let dice = document.getElementById('dice')
+               dice.innerHTML = `
+                   <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Dice-3-b.svg" alt="">
+                  
+               `
+            }
+            else if (ceilNum == 4){
+                // alert('Its "4"')
+                let dice = document.getElementById('dice')
+               dice.innerHTML = `
+                   <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Dice-4-b.svg" alt="">
+               `
+            }
+            else if (ceilNum == 5){
+                // alert('Its "5"')
+                let dice = document.getElementById('dice')
+               dice.innerHTML = `
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Dice-5-b.svg" alt="">
+               `
+            }
+            else{
+                // alert('Its "6"')
+                let dice = document.getElementById('dice')
+               dice.innerHTML = `
+                   <img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Dice-6-b.svg" alt="">
+               `
+            }
+            
+        }
+    </script>
+</body>
+</html>
